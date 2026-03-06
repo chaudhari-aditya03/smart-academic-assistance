@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}Syllabus - Smart Academic Assist{% endblock %}
+{% block content %}
+<div class="container mb-5">
+    <div class="page-header mb-4">
+        <h2 class="fw-bold"><i class="fas fa-book-open me-2 text-primary"></i>Course Syllabus</h2>
+        <p class="text-muted">Structured study material organized by subjects and units</p>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="GET" action="{{ url_for('syllabus') }}" class="row g-3 align-items-end">
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Filter by Subject</label>
+                    <select name="subject" class="form-select">
+                        <option value="">All Subjects</option>
+                        {% for s in all_subjects %}
+                        <option value="{{ s.id }}" {% if subject_filter == s.id %}selected{% endif %}>{{ s.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-filter me-2"></i>Apply Filter
+                    </button>
+                </div>
+                {% if subject_filter %}
+                <div class="col-md-3">
+                    <a href="{{ url_for('syllabus') }}" class="btn btn-outline-secondary w-100">
+                        <i class="fas fa-times me-2"></i>Clear Filter
+                    </a>
+                </div>
+                {% endif %}
+            </form>
+        </div>
+    </div>
+
+    {% if not subjects %}
+    <div class="alert alert-info">No subjects found for the selected filter.</div>
+    {% endif %}
+
+    {% for subject in subjects %}
+    <div class="card subject-card mb-4">
+        <div class="card-header subject-header d-flex justify-content-between align-items-center">
+            <div>
+                <h4 class="mb-0 text-white fw-bold">
+                    <i class="fas fa-graduation-cap me-2"></i>{{ subject.name }}
+                </h4>
+                <small class="text-white-50">{{ subject.description }}</small>
+            </div>
+            <span class="badge bg-warning text-dark fs-6">Semester {{ subject.semester }}</span>
+        </div>
+        <div class="card-body">
+            <div class="accordion" id="accordion-{{ subject.id }}">
+                {% for unit in subject.units %}
+                <div class="accordion-item unit-item mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button {% if not loop.first %}collapsed{% endif %} fw-semibold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#collapse-{{ subject.id }}-{{ unit.unit_number }}">
+                            <span class="unit-badge me-3">Unit {{ unit.unit_number }}</span>
+                            {{ unit.title }}
+                        </button>
+                    </h2>
+                    <div id="collapse-{{ subject.id }}-{{ unit.unit_number }}"
+                         class="accordion-collapse collapse {% if loop.first %}show{% endif %}"
+                         data-bs-parent="#accordion-{{ subject.id }}">
+                        <div class="accordion-body">
+                            <p class="text-muted mb-3">{{ unit.description }}</p>
+
+                            <div class="mb-3">
+                                <h6 class="fw-bold text-primary"><i class="fas fa-list-ul me-2"></i>Topics Covered</h6>
+                                <div class="d-flex flex-wrap gap-2">
+                                    {% for topic in unit.topics %}
+                                    <span class="badge topic-badge bg-primary">{{ topic }}</span>
+                                    {% endfor %}
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <h6 class="fw-bold text-success"><i class="fas fa-key me-2"></i>Key Concepts</h6>
+                                <div class="d-flex flex-wrap gap-2">
+                                    {% for concept in unit.key_concepts %}
+                                    <span class="badge bg-light text-dark border concept-badge">{{ concept }}</span>
+                                    {% endfor %}
+                                </div>
+                            </div>
+
+                            <div class="alert alert-warning d-flex mb-0">
+                                <i class="fas fa-lightbulb me-2 mt-1 text-warning"></i>
+                                <div><strong>Study Tip:</strong> {{ unit.study_tips }}</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,377 @@
+[
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "year": 2023,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the time and space complexity of merge sort. Write the algorithm and trace it on the array [5, 2, 8, 1, 9, 3].", "marks": 15, "topic": "Merge Sort", "difficulty": "Medium"},
+      {"question_number": 2, "question": "What is a Binary Search Tree? Implement insertion and deletion operations with examples.", "marks": 20, "topic": "BST", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain Dijkstra's algorithm with a detailed example on a weighted graph.", "marks": 20, "topic": "Shortest Path Algorithms", "difficulty": "Hard"},
+      {"question_number": 4, "question": "What is Dynamic Programming? Solve the 0/1 Knapsack problem using DP with a given example.", "marks": 25, "topic": "Knapsack Problem", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Compare and contrast Arrays and Linked Lists. When would you prefer one over the other?", "marks": 20, "topic": "Arrays", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "year": 2022,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain singly and doubly linked lists. Write an algorithm to reverse a singly linked list.", "marks": 20, "topic": "Linked Lists", "difficulty": "Medium"},
+      {"question_number": 2, "question": "What is a BST? Write algorithms for search, insertion, and deletion. Show with an example.", "marks": 20, "topic": "BST", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Describe Quick Sort algorithm. Analyze its best, average, and worst case time complexities.", "marks": 20, "topic": "Quick Sort", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Explain BFS and DFS graph traversal algorithms with an example graph.", "marks": 20, "topic": "BFS", "difficulty": "Medium"},
+      {"question_number": 5, "question": "What are arrays? Explain one-dimensional and two-dimensional arrays with memory representation.", "marks": 20, "topic": "Arrays", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "year": 2021,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the concept of arrays. Write a program to implement a stack using arrays.", "marks": 20, "topic": "Arrays", "difficulty": "Easy"},
+      {"question_number": 2, "question": "What is a linked list? Compare singly linked list, doubly linked list, and circular linked list.", "marks": 20, "topic": "Linked Lists", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Write and explain the merge sort algorithm. Trace the algorithm on [8, 3, 5, 1, 7, 2, 6, 4].", "marks": 20, "topic": "Merge Sort", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Explain BST with all operations. What are AVL trees and why are they needed?", "marks": 20, "topic": "BST", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Explain the Knapsack problem using Dynamic Programming with a clear example.", "marks": 20, "topic": "Knapsack Problem", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "year": 2020,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Discuss various types of linked lists. Write an algorithm to insert and delete a node in a doubly linked list.", "marks": 25, "topic": "Linked Lists", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Explain BST and write the algorithm for inorder, preorder, and postorder traversals.", "marks": 25, "topic": "BST", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Compare Bubble Sort, Selection Sort, and Merge Sort with their time complexities.", "marks": 20, "topic": "Merge Sort", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Implement a queue using arrays. Explain the concept of circular queue.", "marks": 15, "topic": "Arrays", "difficulty": "Easy"},
+      {"question_number": 5, "question": "Explain Dynamic Programming. Solve the Longest Common Subsequence problem using DP.", "marks": 15, "topic": "Knapsack Problem", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "year": 2019,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the array data structure. Write an algorithm to perform binary search on a sorted array.", "marks": 20, "topic": "Arrays", "difficulty": "Easy"},
+      {"question_number": 2, "question": "What is a linked list? Write functions to insert at head, tail, and a given position in a singly linked list.", "marks": 20, "topic": "Linked Lists", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain operations on a Binary Search Tree with an example. What is the time complexity for search?", "marks": 20, "topic": "BST", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Write merge sort algorithm and analyze its time and space complexity. When is merge sort preferred over quick sort?", "marks": 20, "topic": "Merge Sort", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Explain Dijkstra's shortest path algorithm. Apply it to a given weighted directed graph.", "marks": 20, "topic": "Shortest Path Algorithms", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "year": 2023,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain Round Robin CPU scheduling algorithm. Calculate average waiting time and turnaround time for a given set of processes.", "marks": 20, "topic": "Round Robin", "difficulty": "Medium"},
+      {"question_number": 2, "question": "What is a page replacement algorithm? Compare FIFO, LRU, and Optimal page replacement with an example.", "marks": 25, "topic": "Page Replacement Algorithms", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Explain the Banker's algorithm for deadlock avoidance with a numerical example.", "marks": 25, "topic": "Deadlock Avoidance", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Describe process scheduling in operating systems. Explain all process states and transitions.", "marks": 15, "topic": "Process Scheduling", "difficulty": "Easy"},
+      {"question_number": 5, "question": "What are semaphores? Explain how they are used to solve the critical section problem.", "marks": 15, "topic": "Semaphores", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "year": 2022,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Compare FCFS, SJF, and Round Robin scheduling algorithms. Calculate waiting time and turnaround time for given processes.", "marks": 25, "topic": "Round Robin", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Explain paging and segmentation in memory management. What is the difference between internal and external fragmentation?", "marks": 20, "topic": "Page Replacement Algorithms", "difficulty": "Medium"},
+      {"question_number": 3, "question": "What is deadlock? Explain the four necessary conditions and methods of deadlock prevention.", "marks": 20, "topic": "Deadlock Avoidance", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Explain CPU scheduling and the role of the dispatcher. What factors affect scheduling performance?", "marks": 20, "topic": "Process Scheduling", "difficulty": "Easy"},
+      {"question_number": 5, "question": "Describe the producer-consumer problem and its solution using semaphores.", "marks": 15, "topic": "Semaphores", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "year": 2021,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Apply Round Robin scheduling (quantum=2) to a set of processes and compute average waiting time and turnaround time.", "marks": 25, "topic": "Round Robin", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Explain LRU and FIFO page replacement algorithms with a reference string example. Calculate number of page faults.", "marks": 25, "topic": "Page Replacement Algorithms", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Describe the Banker's algorithm. Apply it to determine if the system is in a safe state.", "marks": 20, "topic": "Deadlock Avoidance", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Explain process scheduling criteria. Compare preemptive and non-preemptive scheduling.", "marks": 15, "topic": "Process Scheduling", "difficulty": "Easy"},
+      {"question_number": 5, "question": "What are semaphores and mutexes? How do they solve synchronization problems?", "marks": 15, "topic": "Semaphores", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "year": 2020,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain FCFS, SJF, and Round Robin scheduling algorithms with Gantt charts for given processes.", "marks": 25, "topic": "Round Robin", "difficulty": "Medium"},
+      {"question_number": 2, "question": "What is virtual memory? Explain demand paging and apply Optimal page replacement to a given reference string.", "marks": 25, "topic": "Page Replacement Algorithms", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Discuss deadlock detection and recovery methods. Explain resource allocation graphs.", "marks": 20, "topic": "Deadlock Avoidance", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Describe different CPU scheduling algorithms. What is CPU burst time?", "marks": 15, "topic": "Process Scheduling", "difficulty": "Easy"},
+      {"question_number": 5, "question": "Explain how semaphores can be used to implement mutual exclusion in a critical section.", "marks": 15, "topic": "Semaphores", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "year": 2019,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain Round Robin scheduling. Why is time quantum selection critical? Calculate metrics for a given example.", "marks": 20, "topic": "Round Robin", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Compare FIFO, LRU, and Optimal page replacement algorithms. Which gives minimum page faults?", "marks": 25, "topic": "Page Replacement Algorithms", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Explain the concept of deadlock. What is Banker's algorithm and how does it ensure safe state?", "marks": 25, "topic": "Deadlock Avoidance", "difficulty": "Hard"},
+      {"question_number": 4, "question": "What is process scheduling? Explain the states of a process and transitions between them.", "marks": 15, "topic": "Process Scheduling", "difficulty": "Easy"},
+      {"question_number": 5, "question": "Differentiate between binary semaphore and counting semaphore. Explain with examples.", "marks": 15, "topic": "Semaphores", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "year": 2023,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the OSI reference model. Describe the functions of each layer with examples.", "marks": 20, "topic": "OSI Model", "difficulty": "Medium"},
+      {"question_number": 2, "question": "What is TCP? Explain the TCP three-way handshake and four-way termination process.", "marks": 20, "topic": "TCP", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain IP addressing and subnetting. Calculate subnet addresses for given IP addresses and subnet masks.", "marks": 25, "topic": "Subnetting", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Describe the DNS resolution process from start to finish for a URL request.", "marks": 20, "topic": "DNS", "difficulty": "Medium"},
+      {"question_number": 5, "question": "What is error detection? Explain CRC with a step-by-step example.", "marks": 15, "topic": "Error Detection", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "year": 2022,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Compare OSI model and TCP/IP model. What are the key differences in their layer structure?", "marks": 20, "topic": "OSI Model", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Explain TCP flow control and congestion control mechanisms in detail.", "marks": 20, "topic": "TCP", "difficulty": "Hard"},
+      {"question_number": 3, "question": "What is subnetting? Perform subnetting to create 4 subnets from the network 192.168.10.0/24.", "marks": 25, "topic": "Subnetting", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Describe Dijkstra's link state routing algorithm with an example network.", "marks": 20, "topic": "Routing Algorithms", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Explain the sliding window protocol. How does it improve efficiency over stop-and-wait?", "marks": 15, "topic": "TCP", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "year": 2021,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Describe all seven layers of the OSI model with their protocols and functions.", "marks": 25, "topic": "OSI Model", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Explain TCP connection establishment and termination. What happens during a TCP reset?", "marks": 20, "topic": "TCP", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Calculate the number of hosts and network address for a given IP and subnet mask. Explain CIDR notation.", "marks": 20, "topic": "Subnetting", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Explain CSMA/CD and CSMA/CA protocols. Where is each used and why?", "marks": 20, "topic": "MAC Protocols", "difficulty": "Medium"},
+      {"question_number": 5, "question": "What is HTTP? Explain HTTP request/response cycle and the methods GET, POST, PUT, DELETE.", "marks": 15, "topic": "HTTP", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "year": 2020,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the functions of each layer in the OSI model. How does encapsulation work?", "marks": 20, "topic": "OSI Model", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Compare TCP and UDP. When would you choose UDP over TCP for an application?", "marks": 20, "topic": "TCP", "difficulty": "Easy"},
+      {"question_number": 3, "question": "Explain IP addressing classes A, B, C, D, E. Perform subnetting for a class C network.", "marks": 25, "topic": "Subnetting", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Describe distance vector routing and link state routing. What are their advantages and disadvantages?", "marks": 20, "topic": "Routing Algorithms", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Explain SSL/TLS handshake process and how it provides secure communication.", "marks": 15, "topic": "SSL/TLS", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "year": 2019,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain the OSI model layers. What are the responsibilities of the network layer?", "marks": 20, "topic": "OSI Model", "difficulty": "Medium"},
+      {"question_number": 2, "question": "Describe the TCP three-way handshake process. Explain TCP segment structure.", "marks": 25, "topic": "TCP", "difficulty": "Medium"},
+      {"question_number": 3, "question": "What is subnetting? Given the IP address 172.16.0.0/16, create subnets for 4 departments each needing 100 hosts.", "marks": 25, "topic": "Subnetting", "difficulty": "Hard"},
+      {"question_number": 4, "question": "Explain Hamming code for error correction. Encode the data 1011 using Hamming code.", "marks": 15, "topic": "Error Detection", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Describe the DNS protocol. How does a browser resolve a domain name to an IP address?", "marks": 15, "topic": "DNS", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "year": 2023,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain normalization. Normalize the given relation to BCNF through 1NF, 2NF, and 3NF.", "marks": 25, "topic": "Normalization", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Write SQL queries to create tables, insert data, and perform complex joins. Include GROUP BY and HAVING clauses.", "marks": 20, "topic": "SQL", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain ACID properties of transactions. Why are they important for database integrity?", "marks": 20, "topic": "ACID Properties", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Design an ER diagram for a university database with students, courses, and instructors.", "marks": 20, "topic": "ER Diagrams", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Explain Two-Phase Locking (2PL) protocol. How does it ensure serializability?", "marks": 15, "topic": "Concurrency Control", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "year": 2022,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "What is normalization? Explain 1NF, 2NF, 3NF, and BCNF with examples and why each is important.", "marks": 25, "topic": "Normalization", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Write SQL queries for nested subqueries, correlated subqueries, and all types of JOINs.", "marks": 20, "topic": "SQL", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain ACID properties. What happens when a transaction violates atomicity or durability?", "marks": 20, "topic": "ACID Properties", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Describe B+ tree structure. Show insertion and deletion operations on a B+ tree.", "marks": 20, "topic": "B+ Trees", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Explain transaction scheduling. What is conflict serializability?", "marks": 15, "topic": "Concurrency Control", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "year": 2021,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Perform normalization on a given unnormalized table up to BCNF. Identify all functional dependencies.", "marks": 25, "topic": "Normalization", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Write SQL queries using aggregate functions (COUNT, SUM, AVG, MAX, MIN) and HAVING clause.", "marks": 20, "topic": "SQL", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain ACID properties with examples. What is a transaction rollback and when is it needed?", "marks": 20, "topic": "ACID Properties", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Draw an ER diagram for an e-commerce database. Convert it to relational schema.", "marks": 20, "topic": "ER Diagrams", "difficulty": "Medium"},
+      {"question_number": 5, "question": "What is query optimization? Explain different techniques used by query optimizers.", "marks": 15, "topic": "Query Optimization", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "year": 2020,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain functional dependencies and normalization. Convert a relation to 3NF and BCNF.", "marks": 25, "topic": "Normalization", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Write and explain SQL DDL statements (CREATE, ALTER, DROP) and DML statements (INSERT, UPDATE, DELETE).", "marks": 20, "topic": "SQL", "difficulty": "Easy"},
+      {"question_number": 3, "question": "What are ACID properties? Explain isolation levels in database transactions.", "marks": 20, "topic": "ACID Properties", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Explain relational algebra operations with examples: SELECT, PROJECT, JOIN, UNION, DIFFERENCE.", "marks": 20, "topic": "Relational Algebra", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Describe deadlock handling in DBMS. How is it different from OS deadlocks?", "marks": 15, "topic": "Concurrency Control", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "year": 2019,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain 1NF, 2NF, 3NF, and BCNF with clear examples. Show step-by-step normalization.", "marks": 25, "topic": "Normalization", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Write SQL queries for complex JOIN operations. Explain INNER JOIN, LEFT JOIN, and FULL OUTER JOIN.", "marks": 20, "topic": "SQL", "difficulty": "Medium"},
+      {"question_number": 3, "question": "Explain ACID properties of database transactions with real-world examples.", "marks": 20, "topic": "ACID Properties", "difficulty": "Medium"},
+      {"question_number": 4, "question": "What are indexes in DBMS? Explain dense index, sparse index, and clustered index.", "marks": 20, "topic": "B+ Trees", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Describe the ER model. What are weak entities and partial keys? Give examples.", "marks": 15, "topic": "ER Diagrams", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "year": 2023,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain Linear Regression. Derive the normal equation and explain gradient descent optimization.", "marks": 25, "topic": "Linear Regression", "difficulty": "Hard"},
+      {"question_number": 2, "question": "What are neural networks? Explain backpropagation algorithm with a step-by-step example.", "marks": 25, "topic": "Neural Networks", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Explain K-Means clustering algorithm. What are the limitations and how do you choose K?", "marks": 20, "topic": "K-Means Clustering", "difficulty": "Medium"},
+      {"question_number": 4, "question": "What is the bias-variance tradeoff? Explain overfitting and underfitting with examples.", "marks": 15, "topic": "Supervised Learning", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Describe Support Vector Machines. What is the kernel trick and why is it used?", "marks": 15, "topic": "Support Vector Machines", "difficulty": "Hard"}
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "year": 2022,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Derive the gradient descent algorithm for Linear Regression. Explain learning rate selection.", "marks": 25, "topic": "Linear Regression", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Explain the architecture of a neural network. Describe forward propagation and backpropagation.", "marks": 25, "topic": "Neural Networks", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Describe Principal Component Analysis (PCA). How is it used for dimensionality reduction?", "marks": 20, "topic": "PCA", "difficulty": "Hard"},
+      {"question_number": 4, "question": "What is Logistic Regression? How does it differ from Linear Regression?", "marks": 15, "topic": "Linear Regression", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Explain Random Forest algorithm. How does ensemble learning improve performance?", "marks": 15, "topic": "Random Forest", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "year": 2021,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Implement Linear Regression using the least squares method. Apply it to a given dataset.", "marks": 25, "topic": "Linear Regression", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Explain neural networks and gradient descent. What are activation functions and why are they needed?", "marks": 25, "topic": "Neural Networks", "difficulty": "Hard"},
+      {"question_number": 3, "question": "What is K-Means clustering? Trace the algorithm on a small dataset with K=2.", "marks": 20, "topic": "K-Means Clustering", "difficulty": "Medium"},
+      {"question_number": 4, "question": "Explain Decision Tree algorithm. What is information gain and how is it calculated?", "marks": 15, "topic": "Decision Trees", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Describe the types of machine learning: supervised, unsupervised, and reinforcement learning.", "marks": 15, "topic": "Supervised Learning", "difficulty": "Easy"}
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "year": 2020,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain Linear Regression with multiple variables. What is regularization and why is it important?", "marks": 25, "topic": "Linear Regression", "difficulty": "Hard"},
+      {"question_number": 2, "question": "Describe backpropagation in neural networks. Derive the weight update rule for a simple network.", "marks": 25, "topic": "Neural Networks", "difficulty": "Hard"},
+      {"question_number": 3, "question": "What is the K-Nearest Neighbor (k-NN) algorithm? Explain the effect of K on classification.", "marks": 20, "topic": "K-Means Clustering", "difficulty": "Easy"},
+      {"question_number": 4, "question": "Explain Support Vector Machines with a diagram. What is the margin and support vector?", "marks": 15, "topic": "Support Vector Machines", "difficulty": "Medium"},
+      {"question_number": 5, "question": "Describe cross-validation techniques. What is k-fold cross-validation?", "marks": 15, "topic": "Supervised Learning", "difficulty": "Medium"}
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "year": 2019,
+    "semester": "End Semester",
+    "duration": "3 hours",
+    "max_marks": 100,
+    "questions": [
+      {"question_number": 1, "question": "Explain Linear Regression and cost function. How is gradient descent used to minimize the cost function?", "marks": 25, "topic": "Linear Regression", "difficulty": "Hard"},
+      {"question_number": 2, "question": "What are convolutional neural networks (CNN)? Explain convolution, pooling, and fully connected layers.", "marks": 25, "topic": "Neural Networks", "difficulty": "Hard"},
+      {"question_number": 3, "question": "Explain the Naive Bayes classifier. Apply it to a text classification example.", "marks": 20, "topic": "Decision Trees", "difficulty": "Medium"},
+      {"question_number": 4, "question": "What is PCA? Explain the steps to perform PCA on a dataset.", "marks": 15, "topic": "PCA", "difficulty": "Hard"},
+      {"question_number": 5, "question": "Differentiate between supervised and unsupervised learning. Give two examples of each.", "marks": 15, "topic": "Supervised Learning", "difficulty": "Easy"}
+    ]
+  }
+]

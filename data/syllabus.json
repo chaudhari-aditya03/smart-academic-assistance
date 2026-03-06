@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cs301",
+    "name": "Data Structures and Algorithms",
+    "semester": 3,
+    "description": "Study of fundamental data structures and algorithmic techniques for efficient problem solving.",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Linear Data Structures",
+        "topics": ["Arrays", "Linked Lists", "Stacks", "Queues"],
+        "description": "Introduction to linear data structures and their operations.",
+        "key_concepts": ["Time complexity", "Space complexity", "Dynamic arrays", "Pointer manipulation"],
+        "study_tips": "Practice implementation from scratch. Focus on time and space complexity for each operation."
+      },
+      {
+        "unit_number": 2,
+        "title": "Trees and Hierarchical Structures",
+        "topics": ["Binary Trees", "BST", "AVL Trees", "Heaps"],
+        "description": "Tree-based data structures and their applications.",
+        "key_concepts": ["Tree traversals", "Height-balanced trees", "Priority queues", "Tree rotations"],
+        "study_tips": "Draw trees when solving problems. Master all traversal methods (in-order, pre-order, post-order)."
+      },
+      {
+        "unit_number": 3,
+        "title": "Graph Algorithms",
+        "topics": ["Graph Representation", "BFS", "DFS", "Shortest Path Algorithms"],
+        "description": "Graph theory fundamentals and traversal algorithms.",
+        "key_concepts": ["Adjacency matrix", "Adjacency list", "Dijkstra's algorithm", "Bellman-Ford"],
+        "study_tips": "Visualize graphs before coding. Practice Dijkstra and Floyd-Warshall manually."
+      },
+      {
+        "unit_number": 4,
+        "title": "Sorting and Searching",
+        "topics": ["Bubble Sort", "Merge Sort", "Quick Sort", "Binary Search", "Hashing"],
+        "description": "Fundamental sorting algorithms and efficient search techniques.",
+        "key_concepts": ["Comparison-based sorting", "Divide and conquer", "Hash functions", "Collision resolution"],
+        "study_tips": "Memorize time complexities. Practice coding merge sort and quick sort without looking at notes."
+      },
+      {
+        "unit_number": 5,
+        "title": "Dynamic Programming and Greedy",
+        "topics": ["Memoization", "Tabulation", "Knapsack Problem", "Greedy Algorithms"],
+        "description": "Advanced algorithm design paradigms.",
+        "key_concepts": ["Optimal substructure", "Overlapping subproblems", "Greedy choice property"],
+        "study_tips": "Identify the state and transition function first. Start with recursion then optimize with DP."
+      }
+    ]
+  },
+  {
+    "id": "cs401",
+    "name": "Operating Systems",
+    "semester": 4,
+    "description": "Principles and design of modern operating systems including process management, memory, and file systems.",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Process Management",
+        "topics": ["Process States", "Process Scheduling", "Context Switching", "Threads"],
+        "description": "Understanding processes, their lifecycle and scheduling in OS.",
+        "key_concepts": ["PCB", "Scheduling algorithms", "Multithreading", "Process synchronization"],
+        "study_tips": "Draw process state diagrams. Practice scheduling algorithm calculations (Gantt charts)."
+      },
+      {
+        "unit_number": 2,
+        "title": "CPU Scheduling",
+        "topics": ["FCFS", "SJF", "Round Robin", "Priority Scheduling", "Multilevel Queue"],
+        "description": "CPU scheduling algorithms and their performance evaluation.",
+        "key_concepts": ["Waiting time", "Turnaround time", "Throughput", "Preemptive vs Non-preemptive"],
+        "study_tips": "Solve numerical problems for each scheduling algorithm. Calculate average waiting time."
+      },
+      {
+        "unit_number": 3,
+        "title": "Memory Management",
+        "topics": ["Paging", "Segmentation", "Virtual Memory", "Page Replacement Algorithms"],
+        "description": "Memory organization, allocation and virtual memory concepts.",
+        "key_concepts": ["Page table", "TLB", "Demand paging", "Page faults", "LRU, FIFO, Optimal"],
+        "study_tips": "Practice page replacement problems numerically. Understand internal and external fragmentation."
+      },
+      {
+        "unit_number": 4,
+        "title": "Process Synchronization and Deadlock",
+        "topics": ["Critical Section", "Semaphores", "Mutex", "Deadlock Detection", "Deadlock Avoidance"],
+        "description": "Synchronization mechanisms and deadlock handling.",
+        "key_concepts": ["Race conditions", "Banker's algorithm", "Resource allocation graph", "Coffman conditions"],
+        "study_tips": "Understand the four necessary conditions for deadlock. Practice Banker's algorithm problems."
+      },
+      {
+        "unit_number": 5,
+        "title": "File Systems and I/O",
+        "topics": ["File Allocation Methods", "Directory Structure", "Disk Scheduling", "I/O Management"],
+        "description": "File system organization and disk management.",
+        "key_concepts": ["FAT", "Inode", "SSTF", "SCAN", "C-SCAN disk scheduling"],
+        "study_tips": "Calculate seek times for disk scheduling algorithms. Understand file allocation tables."
+      }
+    ]
+  },
+  {
+    "id": "cs501",
+    "name": "Computer Networks",
+    "semester": 5,
+    "description": "Fundamentals of computer networking, protocols, and network security.",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Network Fundamentals and OSI Model",
+        "topics": ["OSI Layers", "TCP/IP Model", "Network Topologies", "Transmission Media"],
+        "description": "Introduction to networking concepts and layered architecture.",
+        "key_concepts": ["Protocol layering", "Encapsulation", "Physical media types", "Network devices"],
+        "study_tips": "Memorize all 7 OSI layers and their functions. Compare OSI with TCP/IP model."
+      },
+      {
+        "unit_number": 2,
+        "title": "Data Link Layer",
+        "topics": ["Error Detection", "Error Correction", "Flow Control", "MAC Protocols", "Ethernet"],
+        "description": "Data link layer protocols and error handling mechanisms.",
+        "key_concepts": ["CRC", "Hamming code", "Sliding window", "CSMA/CD", "CSMA/CA"],
+        "study_tips": "Practice CRC and Hamming code calculations. Understand CSMA/CD for Ethernet."
+      },
+      {
+        "unit_number": 3,
+        "title": "Network Layer and Routing",
+        "topics": ["IP Addressing", "Subnetting", "Routing Algorithms", "OSPF", "BGP"],
+        "description": "IP addressing, subnetting and routing protocols.",
+        "key_concepts": ["IPv4", "IPv6", "CIDR", "Distance vector", "Link state routing"],
+        "study_tips": "Practice subnetting extensively. Understand the difference between interior and exterior gateway protocols."
+      },
+      {
+        "unit_number": 4,
+        "title": "Transport Layer",
+        "topics": ["TCP", "UDP", "TCP Connection Management", "Congestion Control", "Flow Control"],
+        "description": "End-to-end communication protocols.",
+        "key_concepts": ["Three-way handshake", "Sliding window protocol", "TCP segments", "Port numbers"],
+        "study_tips": "Draw TCP state diagrams. Understand the difference between flow control and congestion control."
+      },
+      {
+        "unit_number": 5,
+        "title": "Application Layer and Security",
+        "topics": ["HTTP", "DNS", "SMTP", "FTP", "Network Security", "SSL/TLS"],
+        "description": "Application protocols and network security fundamentals.",
+        "key_concepts": ["DNS resolution", "HTTP methods", "Encryption", "Digital certificates", "Firewalls"],
+        "study_tips": "Trace a complete web request from DNS lookup to HTTP response. Study SSL handshake process."
+      }
+    ]
+  },
+  {
+    "id": "cs402",
+    "name": "Database Management Systems",
+    "semester": 4,
+    "description": "Design, implementation and management of relational databases.",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Database Concepts and ER Model",
+        "topics": ["Database Architecture", "ER Diagrams", "Entity Types", "Relationships", "Attributes"],
+        "description": "Fundamental database concepts and entity-relationship modeling.",
+        "key_concepts": ["DBMS architecture", "Entity sets", "Cardinality", "Participation constraints", "Weak entities"],
+        "study_tips": "Practice drawing ER diagrams for real-world scenarios. Identify entities, attributes, and relationships clearly."
+      },
+      {
+        "unit_number": 2,
+        "title": "Relational Model and SQL",
+        "topics": ["Relational Algebra", "SQL DDL", "SQL DML", "Joins", "Subqueries"],
+        "description": "Relational model foundations and SQL programming.",
+        "key_concepts": ["Relational algebra operations", "SELECT statements", "JOIN types", "Aggregate functions", "Nested queries"],
+        "study_tips": "Write SQL queries for every concept learned. Practice complex joins and nested subqueries."
+      },
+      {
+        "unit_number": 3,
+        "title": "Normalization",
+        "topics": ["Functional Dependencies", "1NF", "2NF", "3NF", "BCNF"],
+        "description": "Database normalization to eliminate redundancy.",
+        "key_concepts": ["Anomalies", "Candidate keys", "Prime attributes", "Decomposition", "Lossless join"],
+        "study_tips": "Start by identifying all functional dependencies. Practice normalization step by step with examples."
+      },
+      {
+        "unit_number": 4,
+        "title": "Transaction Management",
+        "topics": ["ACID Properties", "Concurrency Control", "Locking", "Timestamp Ordering", "Recovery"],
+        "description": "Transaction processing and concurrency in databases.",
+        "key_concepts": ["Serializability", "Two-phase locking", "Deadlock in DBMS", "Log-based recovery", "Checkpoints"],
+        "study_tips": "Practice drawing schedules and checking serializability. Understand 2PL and its implications."
+      },
+      {
+        "unit_number": 5,
+        "title": "Indexing and Query Optimization",
+        "topics": ["B-Trees", "B+ Trees", "Hashing", "Query Processing", "Query Optimization"],
+        "description": "Data indexing techniques and query optimization strategies.",
+        "key_concepts": ["Dense vs sparse index", "Clustered index", "Cost estimation", "Query execution plan"],
+        "study_tips": "Understand B+ tree insertions and deletions. Learn how the query optimizer chooses execution plans."
+      }
+    ]
+  },
+  {
+    "id": "cs601",
+    "name": "Machine Learning",
+    "semester": 6,
+    "description": "Fundamentals of machine learning algorithms and applications.",
+    "units": [
+      {
+        "unit_number": 1,
+        "title": "Introduction to Machine Learning",
+        "topics": ["Types of ML", "Supervised Learning", "Unsupervised Learning", "Reinforcement Learning"],
+        "description": "Overview of machine learning paradigms and applications.",
+        "key_concepts": ["Training vs testing", "Overfitting", "Underfitting", "Bias-variance tradeoff"],
+        "study_tips": "Understand when to use each type of ML. Focus on bias-variance tradeoff conceptually."
+      },
+      {
+        "unit_number": 2,
+        "title": "Regression and Classification",
+        "topics": ["Linear Regression", "Logistic Regression", "Decision Trees", "Naive Bayes"],
+        "description": "Core supervised learning algorithms for regression and classification.",
+        "key_concepts": ["Gradient descent", "Cost function", "Sigmoid function", "Information gain", "Entropy"],
+        "study_tips": "Implement linear regression from scratch. Understand gradient descent mathematically."
+      },
+      {
+        "unit_number": 3,
+        "title": "Advanced Classification",
+        "topics": ["Support Vector Machines", "Random Forest", "Ensemble Methods", "k-NN"],
+        "description": "Advanced supervised learning algorithms.",
+        "key_concepts": ["Kernel trick", "Margin maximization", "Bagging", "Boosting", "Cross-validation"],
+        "study_tips": "Visualize SVM hyperplanes. Understand how bagging reduces variance in Random Forests."
+      },
+      {
+        "unit_number": 4,
+        "title": "Unsupervised Learning",
+        "topics": ["K-Means Clustering", "Hierarchical Clustering", "PCA", "Dimensionality Reduction"],
+        "description": "Clustering and dimensionality reduction techniques.",
+        "key_concepts": ["Centroid", "Silhouette score", "Eigenvalues", "Eigenvectors", "Variance explained"],
+        "study_tips": "Run k-means manually on small datasets. Understand PCA as maximizing variance."
+      },
+      {
+        "unit_number": 5,
+        "title": "Neural Networks and Deep Learning",
+        "topics": ["Perceptron", "Backpropagation", "CNN", "RNN", "Transfer Learning"],
+        "description": "Introduction to neural networks and deep learning architectures.",
+        "key_concepts": ["Activation functions", "Weight initialization", "Dropout", "Batch normalization", "Gradient descent variants"],
+        "study_tips": "Implement a simple neural network manually. Understand backpropagation step by step."
+      }
+    ]
+  }
+]
