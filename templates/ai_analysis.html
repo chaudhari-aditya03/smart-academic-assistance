@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+{% block title %}AI Analysis - Smart Academic Assist{% endblock %}
+{% block content %}
+<div class="container mb-5">
+    <div class="page-header mb-4">
+        <h2 class="fw-bold"><i class="fas fa-chart-bar me-2 text-danger"></i>AI Topic Frequency Analysis</h2>
+        <p class="text-muted">AI-powered analysis of important exam topics based on past paper frequency</p>
+    </div>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-3">
+            <div class="card stat-card text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-brain fa-2x text-primary mb-2"></i>
+                    <h3 class="fw-bold text-primary">{{ total_count }}</h3>
+                    <p class="text-muted mb-0">Total Topics Analyzed</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-fire fa-2x text-danger mb-2"></i>
+                    <h3 class="fw-bold text-danger">{{ high_count }}</h3>
+                    <p class="text-muted mb-0">High Importance Topics</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-star fa-2x text-warning mb-2"></i>
+                    <h3 class="fw-bold text-warning">{{ medium_count }}</h3>
+                    <p class="text-muted mb-0">Medium Importance Topics</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card stat-card text-center border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="fas fa-check-circle fa-2x text-success mb-2"></i>
+                    <h3 class="fw-bold text-success">{{ low_count }}</h3>
+                    <p class="text-muted mb-0">Low Importance Topics</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="fw-bold mb-3"><i class="fas fa-info-circle me-2 text-info"></i>Importance Legend</h5>
+            <div class="d-flex gap-4 flex-wrap">
+                <div class="d-flex align-items-center gap-2">
+                    <span class="badge bg-danger fs-6">High</span>
+                    <span class="text-muted">Frequency &ge; 5 &mdash; Must Study Thoroughly</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="badge bg-warning text-dark fs-6">Medium</span>
+                    <span class="text-muted">Frequency &ge; 3 &mdash; Review Carefully</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="badge bg-success fs-6">Low</span>
+                    <span class="text-muted">Frequency &lt; 3 &mdash; Basic Understanding Needed</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <ul class="nav nav-tabs mb-4" id="subjectTabs" role="tablist">
+        {% set subjects_list = subjects_topics.keys() | list %}
+        {% for subject_name in subjects_list %}
+        <li class="nav-item" role="presentation">
+            <button class="nav-link {% if loop.first %}active{% endif %}"
+                    id="tab-{{ loop.index }}"
+                    data-bs-toggle="tab"
+                    data-bs-target="#content-{{ loop.index }}"
+                    type="button" role="tab">
+                {{ subject_name | truncate(25, True, '...') }}
+            </button>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <div class="tab-content">
+        {% for subject_name, topic_list in subjects_topics.items() %}
+        <div class="tab-pane fade {% if loop.first %}show active{% endif %}"
+             id="content-{{ loop.index }}"
+             role="tabpanel">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0 fw-bold">{{ subject_name }}</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th><i class="fas fa-tag me-1"></i>Topic</th>
+                                    <th class="text-center"><i class="fas fa-chart-bar me-1"></i>Frequency</th>
+                                    <th class="text-center"><i class="fas fa-star me-1"></i>Importance</th>
+                                    <th><i class="fas fa-lightbulb me-1"></i>Recommendation</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for item in topic_list %}
+                                <tr>
+                                    <td class="fw-semibold">{{ item.topic }}</td>
+                                    <td class="text-center">
+                                        <div class="d-flex align-items-center justify-content-center gap-2">
+                                            <div class="frequency-bar" style="width: {{ [item.frequency * 15, 100] | min }}px;"></div>
+                                            <span class="fw-bold">{{ item.frequency }}</span>
+                                        </div>
+                                    </td>
+                                    <td class="text-center">
+                                        {% if item.importance == 'High' %}
+                                        <span class="badge bg-danger">High</span>
+                                        {% elif item.importance == 'Medium' %}
+                                        <span class="badge bg-warning text-dark">Medium</span>
+                                        {% else %}
+                                        <span class="badge bg-success">Low</span>
+                                        {% endif %}
+                                    </td>
+                                    <td class="text-muted small">
+                                        {% if item.importance == 'High' %}
+                                        <i class="fas fa-exclamation-circle text-danger me-1"></i>Must study thoroughly
+                                        {% elif item.importance == 'Medium' %}
+                                        <i class="fas fa-star text-warning me-1"></i>Review carefully
+                                        {% else %}
+                                        <i class="fas fa-check text-success me-1"></i>Basic understanding needed
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

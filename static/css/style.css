@@ -1,0 +1,318 @@
+:root {
+  --primary: #2c3e50;
+  --accent: #3498db;
+  --success: #27ae60;
+  --warning: #f39c12;
+  --danger: #e74c3c;
+  --light-bg: #f8f9fa;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: var(--primary) !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+.custom-navbar .nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  transition: color 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  margin: 0 2px;
+}
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #fff !important;
+  background-color: rgba(255,255,255,0.15);
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  padding: 80px 0;
+  margin: -1rem -15px 0 -15px;
+}
+
+/* Stats bar */
+.stats-bar {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+.stat-label {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+}
+
+/* Feature cards */
+.feature-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+.feature-icon {
+  font-size: 1.5rem;
+}
+
+/* Step cards */
+.step-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.step-number {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Subject cards in syllabus */
+.subject-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+.subject-header {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  padding: 1.25rem 1.5rem;
+}
+.unit-badge {
+  background-color: var(--accent);
+  color: white;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.unit-item {
+  border: 1px solid #dee2e6 !important;
+  border-radius: 8px !important;
+}
+.topic-badge {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.concept-badge {
+  font-size: 0.8rem;
+}
+
+/* Book cards */
+.book-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Paper cards */
+.paper-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+.paper-header {
+  background: linear-gradient(135deg, #856404, #f39c12);
+  padding: 1.25rem 1.5rem;
+}
+.question-item {
+  background-color: #f8f9fa;
+  transition: background-color 0.2s ease;
+}
+.question-item:hover {
+  background-color: #e9ecef;
+}
+.topic-tag {
+  background-color: #6c757d !important;
+}
+
+/* Chat interface */
+.chat-container {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+.chat-messages {
+  min-height: 400px;
+  max-height: 500px;
+  overflow-y: auto;
+  background-color: #f0f4f8;
+}
+.message {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.ai-message {
+  align-items: flex-start;
+}
+.user-message {
+  align-items: flex-end;
+}
+.message-bubble {
+  max-width: 80%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.ai-message .message-bubble {
+  background-color: #fff;
+  color: #333;
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.user-message .message-bubble {
+  background: linear-gradient(135deg, var(--accent), #1a6db5);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+.message-time {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 4px;
+  padding: 0 4px;
+}
+.chat-avatar {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.suggested-questions {
+  background-color: #fafbfc;
+}
+.suggested-chip {
+  background-color: #e8f4fd;
+  color: var(--accent);
+  border: 1px solid #bee3f8;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  padding: 5px 12px;
+  transition: all 0.2s ease;
+}
+.suggested-chip:hover {
+  background-color: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+.chat-input-area {
+  background-color: #fff;
+}
+.loading-dots {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  padding: 8px;
+}
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #999;
+  animation: bounce 1.4s infinite ease-in-out;
+}
+.loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+.loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
+
+/* AI Analysis */
+.stat-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+.frequency-bar {
+  height: 8px;
+  background: linear-gradient(90deg, var(--accent), var(--primary));
+  border-radius: 4px;
+  min-width: 10px;
+}
+
+/* Subject filter buttons */
+.subject-filter-btn.active {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: white !important;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--primary);
+  color: #ccc;
+}
+.footer p {
+  color: rgba(255,255,255,0.6) !important;
+}
+
+/* Page header */
+.page-header {
+  border-left: 4px solid var(--accent);
+  padding-left: 1rem;
+}
+
+/* General */
+.card {
+  border-radius: 12px;
+}
+.btn {
+  border-radius: 8px;
+}
+.badge {
+  border-radius: 6px;
+}
+
+/* Scrollbar */
+.chat-messages::-webkit-scrollbar { width: 6px; }
+.chat-messages::-webkit-scrollbar-track { background: #f1f1f1; }
+.chat-messages::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
+
+/* Responsive */
+@media (max-width: 576px) {
+  .hero-section { padding: 50px 0; }
+  .display-4 { font-size: 1.8rem; }
+  .message-bubble { max-width: 95%; }
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "subject": "Data Structures and Algorithms",
+    "subject_id": "cs301",
+    "books": [
+      {
+        "title": "Introduction to Algorithms",
+        "author": "Cormen, Leiserson, Rivest, Stein",
+        "edition": "4th Edition",
+        "type": "Textbook",
+        "description": "The definitive guide to algorithms, covering a broad range of algorithms in depth with rigorous mathematical foundations.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "Data Structures and Algorithms in Python",
+        "author": "Michael T. Goodrich",
+        "edition": "1st Edition",
+        "type": "Textbook",
+        "description": "A comprehensive text on data structures using Python, excellent for beginners to intermediate learners.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "Algorithms (4th Edition)",
+        "author": "Robert Sedgewick and Kevin Wayne",
+        "edition": "4th Edition",
+        "type": "Reference",
+        "description": "Broad coverage of important algorithms and data structures with Java implementations.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "Cracking the Coding Interview",
+        "author": "Gayle Laakmann McDowell",
+        "edition": "6th Edition",
+        "type": "Reference",
+        "description": "Essential guide for interview preparation with 189 programming questions and solutions.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "GeeksforGeeks DSA Self Paced Course",
+        "author": "GeeksforGeeks",
+        "edition": "Online 2024",
+        "type": "Online Resource",
+        "description": "Comprehensive online course covering all data structures and algorithms with practice problems.",
+        "difficulty": "Beginner",
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "subject": "Operating Systems",
+    "subject_id": "cs401",
+    "books": [
+      {
+        "title": "Operating System Concepts (Dinosaur Book)",
+        "author": "Silberschatz, Galvin, Gagne",
+        "edition": "10th Edition",
+        "type": "Textbook",
+        "description": "The most widely used OS textbook covering all major OS concepts with real-world examples.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "Modern Operating Systems",
+        "author": "Andrew S. Tanenbaum",
+        "edition": "4th Edition",
+        "type": "Textbook",
+        "description": "Comprehensive OS text with detailed coverage of processes, memory management, file systems, and distributed systems.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "Operating Systems: Three Easy Pieces",
+        "author": "Remzi H. Arpaci-Dusseau",
+        "edition": "Online Edition",
+        "type": "Online Resource",
+        "description": "Free online textbook that breaks OS concepts into virtualization, concurrency, and persistence.",
+        "difficulty": "Beginner",
+        "link": "#"
+      },
+      {
+        "title": "Operating Systems: Internals and Design Principles",
+        "author": "William Stallings",
+        "edition": "9th Edition",
+        "type": "Reference",
+        "description": "Detailed treatment of OS principles with balanced coverage of theory and practice.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "subject": "Computer Networks",
+    "subject_id": "cs501",
+    "books": [
+      {
+        "title": "Computer Networks",
+        "author": "Andrew S. Tanenbaum",
+        "edition": "6th Edition",
+        "type": "Textbook",
+        "description": "Comprehensive networking textbook covering all layers of the OSI model with protocol details.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "Computer Networking: A Top-Down Approach",
+        "author": "Kurose and Ross",
+        "edition": "8th Edition",
+        "type": "Textbook",
+        "description": "Popular networking text using a top-down approach, starting from applications down to physical layer.",
+        "difficulty": "Beginner",
+        "link": "#"
+      },
+      {
+        "title": "Data Communications and Networking",
+        "author": "Behrouz A. Forouzan",
+        "edition": "5th Edition",
+        "type": "Textbook",
+        "description": "Clear exposition of data communications and networking with numerous examples and diagrams.",
+        "difficulty": "Beginner",
+        "link": "#"
+      },
+      {
+        "title": "TCP/IP Illustrated, Volume 1",
+        "author": "W. Richard Stevens",
+        "edition": "2nd Edition",
+        "type": "Reference",
+        "description": "In-depth reference on TCP/IP protocols with packet traces and detailed protocol analysis.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "Cisco Networking Academy CCNA",
+        "author": "Cisco Systems",
+        "edition": "Online 2024",
+        "type": "Online Resource",
+        "description": "Industry-standard networking curriculum covering practical aspects of networking and configuration.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "subject": "Database Management Systems",
+    "subject_id": "cs402",
+    "books": [
+      {
+        "title": "Database System Concepts",
+        "author": "Silberschatz, Korth, Sudarshan",
+        "edition": "7th Edition",
+        "type": "Textbook",
+        "description": "The definitive DBMS textbook covering relational model, SQL, normalization, and transaction processing.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "Fundamentals of Database Systems",
+        "author": "Elmasri and Navathe",
+        "edition": "7th Edition",
+        "type": "Textbook",
+        "description": "Comprehensive introduction to database systems with extensive coverage of ER modeling and SQL.",
+        "difficulty": "Beginner",
+        "link": "#"
+      },
+      {
+        "title": "Database Management Systems",
+        "author": "Ramakrishnan and Gehrke",
+        "edition": "3rd Edition",
+        "type": "Reference",
+        "description": "In-depth treatment of DBMS internals including query optimization, concurrency, and recovery.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "Learning SQL",
+        "author": "Alan Beaulieu",
+        "edition": "3rd Edition",
+        "type": "Reference",
+        "description": "Practical guide to mastering SQL with real-world examples and exercises.",
+        "difficulty": "Beginner",
+        "link": "#"
+      }
+    ]
+  },
+  {
+    "subject": "Machine Learning",
+    "subject_id": "cs601",
+    "books": [
+      {
+        "title": "Pattern Recognition and Machine Learning",
+        "author": "Christopher M. Bishop",
+        "edition": "1st Edition",
+        "type": "Textbook",
+        "description": "Rigorous mathematical treatment of machine learning algorithms and probabilistic graphical models.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
+        "author": "Aurélien Géron",
+        "edition": "3rd Edition",
+        "type": "Textbook",
+        "description": "Practical introduction to ML with Python, covering both classical algorithms and deep learning.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      },
+      {
+        "title": "The Hundred-Page Machine Learning Book",
+        "author": "Andriy Burkov",
+        "edition": "1st Edition",
+        "type": "Reference",
+        "description": "Concise introduction to machine learning covering core concepts in a highly readable format.",
+        "difficulty": "Beginner",
+        "link": "#"
+      },
+      {
+        "title": "Deep Learning",
+        "author": "Goodfellow, Bengio, Courville",
+        "edition": "1st Edition",
+        "type": "Reference",
+        "description": "Comprehensive deep learning textbook covering mathematical foundations to state-of-the-art architectures.",
+        "difficulty": "Advanced",
+        "link": "#"
+      },
+      {
+        "title": "fast.ai Practical Deep Learning Course",
+        "author": "Jeremy Howard and Rachel Thomas",
+        "edition": "Online 2024",
+        "type": "Online Resource",
+        "description": "Free, practical deep learning course focusing on top-down approach with PyTorch.",
+        "difficulty": "Intermediate",
+        "link": "#"
+      }
+    ]
+  }
+]

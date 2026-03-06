@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block title %}Home - Smart Academic Assist{% endblock %}
+{% block content %}
+<section class="hero-section text-white text-center py-5 mb-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3">
+            <i class="fas fa-graduation-cap me-3"></i>Your Smart Academic Assistant
+        </h1>
+        <p class="lead mb-4">Access structured study materials, books, past papers, and AI-powered learning tools for your CS courses</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="{{ url_for('syllabus') }}" class="btn btn-light btn-lg px-4">
+                <i class="fas fa-book-open me-2"></i>Explore Syllabus
+            </a>
+            <a href="{{ url_for('ai_assistant') }}" class="btn btn-outline-light btn-lg px-4">
+                <i class="fas fa-robot me-2"></i>Start Learning
+            </a>
+        </div>
+    </div>
+</section>
+
+<div class="container mb-5">
+    <div class="stats-bar text-center py-3 mb-5 rounded-3">
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Subjects</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Study Units</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Past Papers</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">AI</span>
+                    <span class="stat-label">Powered</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="text-center mb-4 fw-bold">What We Offer</h2>
+    <div class="row g-4 mb-5">
+        <div class="col-md-4 col-lg">
+            <div class="feature-card card h-100 text-center p-4">
+                <div class="feature-icon mb-3"><i class="fas fa-book-open fa-2x text-primary"></i></div>
+                <h5 class="fw-bold">Study Material</h5>
+                <p class="text-muted">Syllabus-wise structured content with key concepts and study tips for all CS subjects.</p>
+                <a href="{{ url_for('syllabus') }}" class="btn btn-primary btn-sm mt-auto">Explore</a>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg">
+            <div class="feature-card card h-100 text-center p-4">
+                <div class="feature-icon mb-3"><i class="fas fa-book fa-2x text-success"></i></div>
+                <h5 class="fw-bold">Books &amp; References</h5>
+                <p class="text-muted">Curated textbooks, reference books and online resources for each subject.</p>
+                <a href="{{ url_for('books') }}" class="btn btn-success btn-sm mt-auto">Browse</a>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg">
+            <div class="feature-card card h-100 text-center p-4">
+                <div class="feature-icon mb-3"><i class="fas fa-file-alt fa-2x text-warning"></i></div>
+                <h5 class="fw-bold">Past Papers</h5>
+                <p class="text-muted">Previous year exam questions (2019-2023) to help you practice and prepare.</p>
+                <a href="{{ url_for('papers') }}" class="btn btn-warning btn-sm mt-auto">Practice</a>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg">
+            <div class="feature-card card h-100 text-center p-4">
+                <div class="feature-icon mb-3"><i class="fas fa-robot fa-2x text-info"></i></div>
+                <h5 class="fw-bold">AI Assistant</h5>
+                <p class="text-muted">Chat with our AI to get instant help on concepts, tips and subject explanations.</p>
+                <a href="{{ url_for('ai_assistant') }}" class="btn btn-info btn-sm mt-auto">Chat</a>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg">
+            <div class="feature-card card h-100 text-center p-4">
+                <div class="feature-icon mb-3"><i class="fas fa-chart-bar fa-2x text-danger"></i></div>
+                <h5 class="fw-bold">AI Analysis</h5>
+                <p class="text-muted">AI-powered analysis of important exam topics based on past paper frequency.</p>
+                <a href="{{ url_for('ai_analysis') }}" class="btn btn-danger btn-sm mt-auto">Analyze</a>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="text-center mb-4 fw-bold">Getting Started in 3 Simple Steps</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="step-card card text-center p-4 h-100">
+                <div class="step-number">1</div>
+                <h5 class="fw-bold mt-3">Explore Syllabus</h5>
+                <p class="text-muted">Browse the structured syllabus to understand what topics are covered in each subject and unit.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="step-card card text-center p-4 h-100">
+                <div class="step-number">2</div>
+                <h5 class="fw-bold mt-3">Practice Past Papers</h5>
+                <p class="text-muted">Go through previous year question papers and identify patterns. Use AI Analysis to find high-frequency topics.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="step-card card text-center p-4 h-100">
+                <div class="step-number">3</div>
+                <h5 class="fw-bold mt-3">Use AI Assistant</h5>
+                <p class="text-muted">Ask the AI assistant any questions about concepts, get tips, and clarify doubts during your study sessions.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}Previous Year Papers - Smart Academic Assist{% endblock %}
+{% block content %}
+<div class="container mb-5">
+    <div class="page-header mb-4">
+        <h2 class="fw-bold"><i class="fas fa-file-alt me-2 text-warning"></i>Previous Year Papers</h2>
+        <p class="text-muted">Practice with past exam questions (2019-2023)</p>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-5">
+                    <label class="form-label fw-semibold">Subject</label>
+                    <select id="paperSubjectFilter" class="form-select">
+                        <option value="">All Subjects</option>
+                        {% for s in all_subjects %}
+                        <option value="{{ s.id }}" {% if subject_filter == s.id %}selected{% endif %}>{{ s.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Year</label>
+                    <select id="paperYearFilter" class="form-select">
+                        <option value="">All Years</option>
+                        {% for y in range(2023, 2018, -1) %}
+                        <option value="{{ y }}" {% if year_filter == y|string %}selected{% endif %}>{{ y }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button id="applyPaperFilter" class="btn btn-warning w-100 fw-semibold">
+                        <i class="fas fa-filter me-2"></i>Filter Papers
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="papersContainer">
+    {% for paper in papers %}
+    <div class="card paper-card mb-4"
+         data-subject="{{ paper.subject_id }}"
+         data-year="{{ paper.year }}">
+        <div class="card-header paper-header d-flex justify-content-between align-items-center">
+            <div>
+                <h5 class="mb-0 text-white fw-bold">
+                    <i class="fas fa-university me-2"></i>{{ paper.subject }}
+                </h5>
+                <small class="text-white-50">{{ paper.semester }} Examination</small>
+            </div>
+            <div class="text-end">
+                <span class="badge bg-warning text-dark me-2 fs-6">{{ paper.year }}</span>
+                <span class="badge bg-light text-dark">{{ paper.duration }}</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="d-flex gap-3 mb-3 flex-wrap">
+                <span><i class="fas fa-clock me-1 text-primary"></i><strong>Duration:</strong> {{ paper.duration }}</span>
+                <span><i class="fas fa-star me-1 text-warning"></i><strong>Max Marks:</strong> {{ paper.max_marks }}</span>
+                <span><i class="fas fa-question-circle me-1 text-info"></i><strong>Questions:</strong> {{ paper.questions|length }}</span>
+            </div>
+
+            <button class="btn btn-outline-primary btn-sm mb-3" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#questions-{{ loop.index }}">
+                <i class="fas fa-eye me-1"></i>View Questions
+            </button>
+
+            <div class="collapse" id="questions-{{ loop.index }}">
+                {% for q in paper.questions %}
+                <div class="question-item p-3 mb-2 rounded border">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <span class="fw-bold text-primary">Q{{ q.question_number }}.</span>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <span class="badge bg-primary">{{ q.marks }} marks</span>
+                            <span class="badge bg-secondary topic-tag">{{ q.topic }}</span>
+                            {% if q.difficulty == 'Easy' %}
+                            <span class="badge bg-success">{{ q.difficulty }}</span>
+                            {% elif q.difficulty == 'Medium' %}
+                            <span class="badge bg-warning text-dark">{{ q.difficulty }}</span>
+                            {% else %}
+                            <span class="badge bg-danger">{{ q.difficulty }}</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                    <p class="mb-0 text-dark">{{ q.question }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+    </div>
+
+    {% if not papers %}
+    <div class="alert alert-info text-center">
+        <i class="fas fa-info-circle me-2"></i>No papers found for the selected filters.
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
